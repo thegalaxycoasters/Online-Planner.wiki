@@ -20,7 +20,7 @@
 
 ## Who
 ### Who is your audience?
-
+We're creating this project for students to help them achieve/finish their tasks in a timely manner.
 ### Whose opinion matters?
 
 ### Who do you want to reach with your work?
@@ -31,8 +31,8 @@
 
 # What
 ### Constraints
-> The project must be finished within the span of 1 and half months.
-> All communications between our members are done remotely so it may be difficult to get ahold of everyone.
-> Time is valuable since we are all students, we also have responsibilities for other classes which may result into conflicts.
+> * The project must be finished within the span of 1 and half months.
+> * All communications between our members are done remotely so it may be difficult to get ahold of everyone.
+> * Time is valuable since we are all students, we also have responsibilities for other classes which may result into conflicts.
 
 
