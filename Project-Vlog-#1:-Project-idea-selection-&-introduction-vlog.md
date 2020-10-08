@@ -6,6 +6,7 @@
 ***
 # Project Idea/background & business/need opportunity
 > Commonly, students want to be productive with the work that they do but they frequently forget or lose track with what should be done within a period of time due to the lack of structural and organized planning. The main purpose of this project is to support its users to reach their goals/tasks with an organized, structured, interactive and easy to use planner. The project takes user inputs which they can assign start and end dates for the task to be completed. By doing so, the users have the opportunity to think and see ahead of time what needs to be done and set their priorities according to that.
+We thought of creating this project because there are a lot of students who struggle to have a structured mindset on completing work. Therefore, this idea is beneficial for most students.
 
 # Reason
 ### The team's reason to create the project:
@@ -16,13 +17,13 @@
 >4. If our project we developed can be used to help improve the productivity of the students, then we are satisfied with this solution.
 
 # Impact
-> We hope to address the problem of people, in general, not being able to stay up to date with their tasks. With this project, we hope to promote better time management, improve productivity and enhance responsibilities of the users, creating a better society.
+> We hope to address the problem of students, in general, not being able to stay up to date with their tasks. With this project, we strive to promote better time management, improve productivity and enhance responsibilities of the users, creating a better society.
 
 ## Who
 ### Who is your audience?
-We're creating this project for students to help them achieve/finish their tasks in a timely manner.
+> Although we want this online planner to be targeted for those who wants to have an organized schedule, for this project, we will mostly be focusing on students.
 ### Whose opinion matters?
-
+> The students' opinion matters to us in order to for the project to succeed as they are the ones who are targeted scope for this project.
 ### Who do you want to reach with your work?
 
 ### Also, know/discuss where your audience is?
