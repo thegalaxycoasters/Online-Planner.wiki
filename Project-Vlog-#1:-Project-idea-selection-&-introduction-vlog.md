@@ -5,7 +5,7 @@
 
 ***
 # Project Idea/background & business/need opportunity
-> Commonly, people want to be productive with the work that they do but they frequently forget or lose track with what should be done within a period of time due to the lack of structural and organized planning. The main purpose of this project is to support its users to reach their goals/tasks with an organized, structured, interactive and easy to use planner. The project takes user inputs which they can assign start and end dates for the task to be completed. By doing so, the users have the opportunity to think and see ahead of time what needs to be done and set their priorities according to that.
+> Commonly, students want to be productive with the work that they do but they frequently forget or lose track with what should be done within a period of time due to the lack of structural and organized planning. The main purpose of this project is to support its users to reach their goals/tasks with an organized, structured, interactive and easy to use planner. The project takes user inputs which they can assign start and end dates for the task to be completed. By doing so, the users have the opportunity to think and see ahead of time what needs to be done and set their priorities according to that.
 
 # Reason
 ### The team's reason to create the project:
