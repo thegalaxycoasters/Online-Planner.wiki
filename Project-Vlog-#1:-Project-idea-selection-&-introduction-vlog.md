@@ -1,12 +1,18 @@
 # Team Members
-> * Kristoffersen Garces
+> * Kristoffersen Garces 
+> >  I am a third-year SSE student. I've been playing video games since grade 1 and hasn't stopped ever since.
 > * Adhanna Hiyas
+> >  I enjoy drinking coffee and listening to alternative R&B music.
 > * Khelan Natha
+> > (Insert Intro)
+
 
 ***
 # Project Idea/background & business/need opportunity
 > Commonly, students want to be productive with the work that they do but they frequently forget or lose track with what should be done within a period of time due to the lack of structural and organized planning. The main purpose of this project is to support its users to reach their goals/tasks with an organized, structured, interactive and easy to use planner. The project takes user inputs which they can assign start and end dates for the task to be completed. By doing so, the users have the opportunity to think and see ahead of time what needs to be done and set their priorities according to that.
 We thought of creating this project because there are a lot of students who struggle to have a structured mindset on completing work. Therefore, this idea is beneficial for most students.
+
+> Since students are struggling with a hectic school work schedule, we want to provide them an online planner which can organize that agenda. This would give opportunity for students to excel better in their academics and help them achieve their goals. We think that by making this application, we have an opportunity to improve the society by influencing the young students to develop a well-organized and structured habit.
 
 # Reason
 ### The team's reason to create the project:
