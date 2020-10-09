@@ -33,7 +33,7 @@ We thought of creating this project because there are a lot of students who stru
 ### Who do you want to reach with your work?
 > As previously stated, our main target is to reach students but this application is accessible for anyone who needs a helping hand in reaching their goals/tasks. 
 ### Know/discuss where your audience is?
-> We want to reach any students but for the scope of this project our audience are mainly the students in Canada.
+> We want to reach any students but for the scope of this project our audience are mainly the students in Canada. Our project information can be obtained digitally through the internet or campus outlets.
 # What
 ### Constraints
 > * The project must be finished within the span of 1 and half months.
