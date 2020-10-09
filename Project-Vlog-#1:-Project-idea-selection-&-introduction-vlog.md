@@ -25,15 +25,13 @@ We thought of creating this project because there are a lot of students who stru
 ### Whose opinion matters?
 > The students' opinion matters to us in order to for the project to succeed as they are the ones who are targeted scope for this project.
 ### Who do you want to reach with your work?
-
-### Also, know/discuss where your audience is?
-
-### Where do they get their information?
-
+> As previously stated, our main target is to reach students but this application is accessible for anyone who needs a helping hand in reaching their goals/tasks. 
+### Know/discuss where your audience is?
+> We want to reach any students but for the scope of this project our audience are mainly the students in Canada.
 # What
 ### Constraints
 > * The project must be finished within the span of 1 and half months.
 > * All communications between our members are done remotely so it may be difficult to get ahold of everyone.
 > * Time is valuable since we are all students, we also have responsibilities for other classes which may result into conflicts.
-
+> * We are inexperienced in designing and developing an application that is intended to be use by others.
 
