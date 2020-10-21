@@ -2,7 +2,7 @@
 > * Kristoffersen Garces 
 > >  I am a third-year SSE student. I've been playing video games since grade 1 and hasn't stopped ever since.
 > * Adhanna Hiyas
-> >  I enjoy drinking coffee and listening to alternative R&B music.
+> >  I am a third-year SSE student. I enjoy drinking coffee and listening to alternative R&B music.
 > * Khelan Natha
 > > (Insert Intro)
 
