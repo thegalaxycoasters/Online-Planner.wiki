@@ -41,3 +41,6 @@ We thought of creating this project because there are a lot of students who stru
 > * Time is valuable since we are all students, we also have responsibilities for other classes which may result into conflicts.
 > * We are inexperienced in designing and developing an application that is intended to be use by others.
 
+# VLOG
+> https://www.youtube.com/watch?v=1UI_BHZavNo
+
