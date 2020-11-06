@@ -8,4 +8,4 @@
 
 # Lo-Fidelity Sketches
 
-# [Project Vlog #3: Project prerequisites/planning & vlog presentation](https://youtu.be/mJXggnIQv2w)
+# [Project Vlog #3](https://youtu.be/mJXggnIQv2w)
