@@ -9,5 +9,4 @@
 ### [Risk Response Plan](https://github.com/thegalaxycoasters/Online-Planner/blob/main/Risk%20Response%20Plan.pdf)
 ### [User Stores & Envisioned MVP](https://github.com/thegalaxycoasters/Online-Planner/projects/1)
 
-# VLOG
-> https://www.youtube.com/watch?v=V4jqAHabfxw
+# [Project Vlog #2](https://www.youtube.com/watch?v=V4jqAHabfxw)
